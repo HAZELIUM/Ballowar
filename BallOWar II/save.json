@@ -1,0 +1,140 @@
+{
+  "turnuva 32": {
+    "configs": [
+      {
+        "type": "Nişancı",
+        "hp_text": "90"
+      },
+      {
+        "type": "Balistik",
+        "hp_text": "100"
+      },
+      {
+        "type": "Makineli",
+        "hp_text": "95"
+      },
+      {
+        "type": "Tank",
+        "hp_text": "150"
+      },
+      {
+        "type": "Patlayıcı",
+        "hp_text": "85"
+      },
+      {
+        "type": "Hızlı Tetik",
+        "hp_text": "80"
+      },
+      {
+        "type": "Zehirli",
+        "hp_text": "95"
+      },
+      {
+        "type": "Dondurucu",
+        "hp_text": "95"
+      },
+      {
+        "type": "Vampir",
+        "hp_text": "100"
+      },
+      {
+        "type": "Klonlayıcı",
+        "hp_text": "100"
+      },
+      {
+        "type": "Koruyucu",
+        "hp_text": "110"
+      },
+      {
+        "type": "Berserker",
+        "hp_text": "120"
+      },
+      {
+        "type": "Hayalet",
+        "hp_text": "85"
+      },
+      {
+        "type": "Sismik",
+        "hp_text": "110"
+      },
+      {
+        "type": "Avcı",
+        "hp_text": "90"
+      },
+      {
+        "type": "Şifacı",
+        "hp_text": "100"
+      },
+      {
+        "type": "Yıldırım",
+        "hp_text": "85"
+      },
+      {
+        "type": "Büyücü",
+        "hp_text": "90"
+      },
+      {
+        "type": "Kaplan",
+        "hp_text": "80"
+      },
+      {
+        "type": "Ruhçu",
+        "hp_text": "95"
+      },
+      {
+        "type": "Mıknatıs",
+        "hp_text": "120"
+      },
+      {
+        "type": "Kaleci",
+        "hp_text": "130"
+      },
+      {
+        "type": "Gölge",
+        "hp_text": "75"
+      },
+      {
+        "type": "Yankı",
+        "hp_text": "90"
+      },
+      {
+        "type": "Taşıyıcı",
+        "hp_text": "140"
+      },
+      {
+        "type": "Bumerang",
+        "hp_text": "88"
+      },
+      {
+        "type": "Plazma",
+        "hp_text": "85"
+      },
+      {
+        "type": "Meteor",
+        "hp_text": "100"
+      },
+      {
+        "type": "Parazit",
+        "hp_text": "80"
+      },
+      {
+        "type": "Kanca",
+        "hp_text": "90"
+      },
+      {
+        "type": "Sevgililer",
+        "hp_text": "100"
+      },
+      {
+        "type": "Nişancı",
+        "hp_text": "90"
+      }
+    ],
+    "team_mode": false,
+    "team_count": 2,
+    "team_assignments": {},
+    "arena_size": 50,
+    "shrink": true,
+    "shrink_speed": 5
+  }
+}
